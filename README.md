@@ -1,4 +1,3 @@
-cat > README.md << 'EOF'
 # ZETRO - Voice AI Desktop Assistant (Prototype)
 
 Asisten desktop berbasis Python dengan GUI yang menerima perintah suara,
