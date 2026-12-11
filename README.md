@@ -12,7 +12,7 @@ memprosesnya dengan OpenAI API, dan membalas dengan suara ElevenLabs.
 
 ## Instalasi
 ```bash
-git clone https://github.com/USERNAME/zetro.git
+git clone https://github.com/ahmadjufroni/zetro.git
 cd zetro
 python -m venv env
 source env/Scripts/activate   # Windows (Git Bash)
